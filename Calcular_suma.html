@@ -23,7 +23,7 @@
         .input-container input[type="text"] {
             width: 150px;
         }
-        <input type="button" value="Calcular suma"
+        .input type <"button" value="Calcular suma"
 style="background-color: green;" onclick="calcularSuma()">
 
 <input type="button" value="Calcular resta"
@@ -80,6 +80,27 @@ function calcularResta() {
     document.getElementById("resultado").value = a - b;
 }
 </script>
+<script>
+function calcularProducto() {
+    let a = parseInt(document.getElementById("num1").value);
+    let b = parseInt(document.getElementById("num2").value);
+    document.getElementById("resultado").value = a * b;
+}
+</script>
+
+<input type="button" value="Calcular producto"
+onclick="calcularProducto()">
+
+<script>
+function calcularProducto() {
+    let a = parseInt(document.getElementById("num1").value);
+    let b = parseInt(document.getElementById("num2").value);
+    document.getElementById("resultado").value = a * b;
+}
+</script>
+
+<input type="button" value="Calcular producto"
+onclick="calcularProducto()">
 </body>
 </html>
 
